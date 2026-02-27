@@ -7,5 +7,12 @@
       "phone": 672891983
     }
   ],
-  "wallets": []
+  "wallets": [
+    {
+      "id": 1772188786707,
+      "user_id": 4323564,
+      "name": "zineb",
+      "solde": 10
+    }
+  ]
 }

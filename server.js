@@ -1,8 +1,10 @@
 const express = require("express");
 const app = express();
 const userRoutes = require('./routes/userRoute') 
+const walletRoutes = require('./routes/walletRoute')
 app.use(express.json())// to convert to json
 app.use('/', userRoutes)
+app.use('/', walletRoutes)
 
 
 app.listen(3000, () => {
