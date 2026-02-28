@@ -5,6 +5,29 @@
       "name": "zineb",
       "email": "zaynabo@gmail.com",
       "phone": 672891983
+    },
+    {
+      "id": 1772311425238,
+      "name": "sara",
+      "email": "iewfjiew",
+      "phone": 98495
+    },
+    {
+      "id": 1772312645250,
+      "name": "sara",
+      "email": "iewfjiew",
+      "phone": 3478374
+    },
+    {
+      "id": 1772313667097,
+      "name": "hanan",
+      "phone": 3478374
+    },
+    {
+      "id": 1772313928893,
+      "name": "hanan",
+      "email": "ihf@gmail.com",
+      "phone": 3478374
     }
   ],
   "wallets": [
@@ -12,7 +35,7 @@
       "id": 1772188786707,
       "user_id": 4323564,
       "name": "zineb",
-      "solde": 10
+      "solde": 20
     }
   ]
 }
