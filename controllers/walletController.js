@@ -5,9 +5,7 @@ function addWallet(req, res){
     const data = readData()
     const {user_id, name} = req.body
     const findUser = data.users.find((u) => u.id == user_id)
-    if (!user_id || !name){
-        return res.status(400).json({message : "You must fill all fields !"})
-    }else if(!findUser){
+    if(!findUser){
         return res.status(400).json({message : "User does not exist !"})
     }
     const wallet = {
@@ -79,9 +77,6 @@ function deposit(req, res){
         return res.status(404).json({message : "Wallet not found"})
     }
     const {solde} = req.body
-    if(solde < 0){
-        return res.status(400).json({message : "The amount must be positive"})
-    }
     findWallet.solde += parseInt(solde)
     writeData(data)
     return res.status(200).json({message : "Amount deposited successfully"})
@@ -95,9 +90,6 @@ function withdraw(req, res){
         return res.status(400).json({message : "Wallet not found !"})
     }
     const {solde} = req.body
-    if(solde > findWallet.solde){
-        return res.status(400).json({message : "the amount is insufficient !"})
-    }
     findWallet.solde -= parseInt(solde)
     writeData(data)
     return res.status(200).json({message : "Amout withdrawed successfully"})
