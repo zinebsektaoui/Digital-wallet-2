@@ -3,9 +3,6 @@ const {readData, writeData} = require('../data/store')
 function addUser(req, res){
     const data = readData()
     const {name, email, phone} = req.body
-    if(!name || !email || !phone){
-        return res.status(400).json({message : "Tous les champs sont obligatoires"})
-    }
     const user = {
         id : Date.now(),
         name : name,
